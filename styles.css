@@ -1,0 +1,70 @@
+/* Page setup */
+body {
+    background: #f0f4f8;
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+/* Card box */
+.card {
+    background: white;
+    width: 350px;
+    padding: 2rem;
+    border-radius: 15px;
+
+    text-align: center;
+    border-top: 5px solid #4a90e2;
+    border-bottom: 5px solid #4a90e2;
+}
+
+/* Round profile image */
+.profile-img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    border: 3px solid #4a90e2;
+    
+}
+
+
+
+/* Name text */
+.card-content h1 {
+    margin: 0;
+    font-size: 1.8rem;
+    color: #c40f0f;
+}
+
+/* Title text */
+.card-content h3 {
+    margin: 0.5rem 0 1.5rem 0;
+    font-size: 1rem;
+    color: #555;
+    font-weight: normal;
+}
+
+/* Links section */
+.links {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+/* Buttons/links */
+.links a {
+    background: #4a90e2;
+    color: white;
+    text-decoration: none;
+    padding: 0.5rem 1rem;
+    border-radius: 5px;
+    transition: background 0.3s;
+}
+
+/* Hover effect */
+.links a:hover {
+    background: #357ABD;
+}
